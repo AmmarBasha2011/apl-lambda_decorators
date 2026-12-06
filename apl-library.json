@@ -1,0 +1,20 @@
+{
+  "name": "lambda_decorators",
+  "package": "lambda-decorators",
+  "version": "1.0.0",
+  "title": "مكتبة lambda_decorators — مكتبة lambda_decorators للغة APL للغة APL",
+  "description": "مكتبة lambda_decorators للغة APL. كلمات عربية للغة APL تلف حزمة lambda_decorators.",
+  "entry": "lambda_decorators_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lambda-decorators"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lambda_decorators"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lambda_decorators"
+}
